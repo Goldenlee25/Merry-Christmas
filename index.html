@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07152d">
+  <meta name="description" content="A little Christmas magic, made for everyone. Explore Christmas Wonderland.">
+  <title>Christmas Wonderland — A little Christmas magic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="aurora aurora-one"></div><div class="aurora aurora-two"></div>
+    <div id="snow" class="snow"></div><div id="stars" class="stars"></div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Christmas Wonderland home"><span class="brand-mark">✦</span><span>Christmas <b>Wonderland</b></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home" class="nav-link active">⌂ <span>Home</span></a>
+      <a href="#discover" class="nav-link">🎁 <span>Discover</span></a>
+      <a href="#tree" class="nav-link">🎄 <span>Explore</span></a>
+      <a href="#surprises" class="nav-link">✦ <span>Surprises</span></a>
+    </nav>
+    <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" title="Toggle optional sound">♫ <span>Sound off</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A little Christmas magic, made for everyone</p>
+        <h1><span>Merry</span><strong>Christmas!</strong></h1>
+        <p class="hero-message">To all our amazing classmates,<br>wishing you a Merry Christmas and a happy New Year.</p>
+        <p class="hero-submessage">Thank you for being part of the journey this year.</p>
+        <a class="primary-button" href="#discover">Explore the magic <span aria-hidden="true">→</span></a>
+        <p class="micro-hint">✨ Click around. There are surprises waiting.</p>
+      </div>
+      <div class="hero-art" aria-label="A magical snowy Christmas village">
+        <div class="moon"></div><div class="sleigh">🛷</div>
+        <div class="hero-tree"><span class="tree-star">✦</span><span class="tree-lights">●　✧　●<br>✧　●　✧<br>●　✧　●</span></div>
+        <div class="village village-left">🏠</div><div class="village village-right">🏘️</div>
+        <div class="snowbank"></div>
+        <button class="tiny-secret" id="secretStar" type="button" aria-label="A hidden star">✦</button>
+        <div class="hero-sign">Have a wonderful<br>Christmas <span>♡</span></div>
+      </div>
+      <a class="scroll-cue" href="#discover" aria-label="Scroll to discover">⌄</a>
+    </section>
+
+    <section class="section intro-section" id="discover">
+      <div class="section-heading">
+        <p class="eyebrow">YOUR WINTER ADVENTURE</p>
+        <h2>There's magic <em>around every corner.</em></h2>
+        <p>Take a little look around. Open a present, decorate the tree and see what you can discover.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card gift-card">
+          <div class="feature-icon">🎁</div><p class="card-kicker">A LITTLE MYSTERY</p>
+          <h3>Open a present</h3><p>Each gift has a different little surprise inside.</p>
+          <a href="#surprises" class="text-link">Find the presents <span>→</span></a>
+        </article>
+        <article class="feature-card tree-card">
+          <div class="feature-icon">🎄</div><p class="card-kicker">MAKE IT SPARKLE</p>
+          <h3>Decorate the tree</h3><p>Choose a bauble and give our Christmas tree some extra sparkle.</p>
+          <a href="#tree" class="text-link">Visit the tree <span>→</span></a>
+        </article>
+        <article class="feature-card star-card">
+          <div class="feature-icon">⭐</div><p class="card-kicker">KEEP YOUR EYES OPEN</p>
+          <h3>Find hidden magic</h3><p>Some surprises are hiding in plain sight. Can you find them all?</p>
+          <a href="#surprises" class="text-link">Start exploring <span>→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section tree-section" id="tree">
+      <div class="section-heading">
+        <p class="eyebrow">A CHRISTMAS TRADITION</p>
+        <h2>Make the tree <em>shine.</em></h2>
+        <p>Choose a decoration below. Every bauble has a little message for you.</p>
+      </div>
+      <div class="tree-stage">
+        <div class="tree-glow"></div>
+        <div class="big-tree" aria-label="Illustrated Christmas tree">
+          <div class="tree-topper">✦</div>
+          <div class="tree-layer layer-one"></div><div class="tree-layer layer-two"></div><div class="tree-layer layer-three"></div>
+          <button class="bauble bauble-one" data-message="Wishing you a season full of laughter and lovely memories." aria-label="Blue bauble">●</button>
+          <button class="bauble bauble-two" data-message="A little reminder: you deserve a brilliant break. Enjoy it!" aria-label="Gold bauble">●</button>
+          <button class="bauble bauble-three" data-message="Here's to new adventures and good things in the year ahead." aria-label="Red bauble">●</button>
+          <button class="bauble bauble-four" data-message="Thanks for being part of this year's journey. Merry Christmas!" aria-label="Silver bauble">●</button>
+          <div class="tree-trunk"></div>
+        </div>
+        <div class="tree-side-note"><span class="note-spark">✧</span><h3>A message in every decoration</h3><p>Tap a glowing bauble to reveal its message.</p><div class="message-display" id="treeMessage" aria-live="polite">Your Christmas message will appear here…</div></div>
+      </div>
+    </section>
+
+    <section class="section presents-section" id="surprises">
+      <div class="section-heading">
+        <p class="eyebrow">SOMETHING FOR YOU</p>
+        <h2>What's inside <em>the presents?</em></h2>
+        <p>Pick a gift. You never know what you'll find.</p>
+      </div>
+      <div class="present-grid">
+        <button class="present present-red" data-title="A little thank you" data-message="Thanks for being part of the class this year. Every person adds something to the journey, and that deserves celebrating." aria-label="Open red present"><span class="gift-bow">✧</span><span class="gift-box">🎁</span><span class="gift-label">A little thank you</span></button>
+        <button class="present present-blue" data-title="A fresh start" data-message="A new year means new opportunities, new memories and plenty more chances to do something brilliant. Here's to what comes next!" aria-label="Open blue present"><span class="gift-bow">✧</span><span class="gift-box">🎁</span><span class="gift-label">A fresh start</span></button>
+        <button class="present present-gold" data-title="A festive challenge" data-message="Your mission: take a proper break, enjoy the little things, eat something lovely and return ready for your next adventure. Mission accepted?" aria-label="Open gold present"><span class="gift-bow">✧</span><span class="gift-box">🎁</span><span class="gift-label">A festive challenge</span></button>
+        <button class="present present-green" data-title="A final surprise" data-message="You found the last present! Sending you warm wishes for a wonderful Christmas and a happy New Year. ✨" aria-label="Open green present"><span class="gift-bow">✧</span><span class="gift-box">🎁</span><span class="gift-label">A final surprise</span></button>
+      </div>
+      <p class="discover-count" id="giftCount" aria-live="polite">0 of 4 presents discovered</p>
+    </section>
+
+    <section class="section finale-section" id="finale">
+      <div class="finale-card">
+        <div class="finale-stars">✦　✧　✦</div>
+        <p class="eyebrow">BEFORE YOU GO</p>
+        <h2>Here's to a <em>brilliant</em> Christmas.</h2>
+        <p>Whatever your plans are this Christmas, I hope you have an amazing time, enjoy the holidays and make some brilliant memories.</p>
+        <p>Thank you for being part of this year.</p>
+        <div class="finale-divider">❄ ✧ ❄</div>
+        <h3>Merry Christmas &amp; Happy New Year!</h3>
+        <button class="primary-button finale-button" id="celebrateButton" type="button">Celebrate ✨</button>
+        <p class="finale-small">Made with a little Christmas magic.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><a href="#home">Christmas Wonderland</a><span>Made for classmates, with festive spirit. ♡</span><a href="#home">Back to top ↑</a></footer>
+
+  <div class="modal-backdrop" id="messageModal" hidden>
+    <div class="message-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-sparkle">✧</div><p class="eyebrow">A CHRISTMAS SURPRISE</p>
+      <h2 id="modalTitle">A little surprise</h2><p id="modalMessage"></p>
+      <button class="primary-button" id="modalOkay" type="button">Lovely, thank you</button>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="celebration-layer" id="celebrationLayer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
